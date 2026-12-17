@@ -1,0 +1,14 @@
+
+@font-face{font-family:"WSA Navigation Preview";src:url(/assets/asset-03-c7d79594dfda.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"WSA Pricing Preview";src:url(/assets/asset-04-103ed55023ed.woff2) format("woff2");font-weight:500;font-style:normal;font-display:swap;unicode-range:U+0020,U+0024-0025,U+002B-002E,U+0030-0039,U+2212}
+/* Approved scope: WSA navigation and financial display values only. */
+header #navigation a,header #navigation .navdrop>button,header #navigation .nav-login,header #menu,header .wsa-page-shortcuts a,header .nav>.btn,header #navigation .mobile-review,footer .footerlinks a{font-family:"WSA Navigation Preview",Arial,Helvetica,sans-serif;font-weight:400;font-synthesis:none;letter-spacing:.025em}
+@media(min-width:1241px){header #navigation{gap:clamp(10px,1.1vw,16px)}header #navigation a,header #navigation .navdrop>button,header #navigation .nav-login{font-size:13px}header .nav>.btn{font-size:13px;white-space:nowrap}}
+@media(max-width:1240px){header #navigation>a:not(.mobile-review),header #navigation .navdrop>button{font-size:17px}header #navigation .drop a,header #navigation .nav-login,header #navigation .mobile-review{font-size:15px}}
+@media(max-width:850px){header .wsa-page-shortcuts a{font-size:clamp(11px,3.2vw,14px);letter-spacing:0}header #menu{font-size:13px}}
+@media(max-width:360px){header #menu{font-size:12px}}
+footer .footerlinks a{font-size:14px}
+#main .price-card strong.rate,#main .founding-value s,#main .op-metrics strong{font-family:"WSA Pricing Preview",Georgia,serif;font-weight:500;font-variant-numeric:lining-nums tabular-nums;font-feature-settings:"lnum" 1,"tnum" 1;letter-spacing:-.012em}
+#main .price-card strong.rate{font-size:clamp(34px,4vw,44px);line-height:1.22}
+#main .price-card .rate span{font-family:Arial,Helvetica,sans-serif;font-weight:400;letter-spacing:0;font-size:13px}
+@media(max-width:420px){#main .price-card strong.rate{font-size:35px}}

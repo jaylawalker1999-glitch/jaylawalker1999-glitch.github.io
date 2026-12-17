@@ -1,0 +1,7 @@
+
+/* Distinct feature titles and readable body copy; only marketing benefit lists. */
+#main .benefit-list strong{color:#eec36e;font-size:16px;font-weight:700;line-height:1.45;letter-spacing:.01em}
+#main .benefit-list p{color:#eee8df;font-weight:400;font-size:14px;line-height:1.65;margin-top:5px}
+#main .section.light .benefit-list strong{color:#805310}
+#main .section.light .benefit-list p{color:#40382f}
+#main .section.light .benefit-mark{color:#805310}

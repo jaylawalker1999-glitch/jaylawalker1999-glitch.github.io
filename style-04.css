@@ -1,0 +1,13 @@
+
+/* Founder scene: architectural bronze studio wall, not a photo card. */
+.founder-editorial{grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);background:#110d0a;min-height:0;overflow:hidden;border-block:1px solid #8e6634;box-shadow:none;}
+.founder-editorial:before{inset:0;z-index:-1;width:100%;height:100%;background:linear-gradient(90deg,transparent 40%,#110d0a 59%);}
+.founder-stage{background:url('/assets/asset-02-7853980dcc88.svg') center/100% 100% no-repeat;padding:0;min-height:420px;overflow:hidden;align-items:stretch;}
+.founder-arch,.founder-stage-label{display:none;}
+.founder-portrait-frame{width:100%;height:100%;min-height:420px;align-self:stretch;overflow:visible;}
+.founder-editorial .brand-founder-photo{position:absolute;width:min(83%,440px);max-width:none;height:auto;left:53%;transform:translateX(-50%);bottom:clamp(-245px,-17vw,-150px);object-fit:contain;filter:none;mask-image:linear-gradient(90deg,transparent,#000 3.5%,#000 96.5%,transparent);}
+.founder-editorial-copy{padding:37px 42px 34px 18px;}
+.founder-editorial-copy h2{font-size:clamp(34px,3.6vw,50px);}
+@media(min-width:1101px){.founder-stage,.founder-portrait-frame{min-height:450px;}.founder-editorial .brand-founder-photo{width:min(89%,440px);top:-53px;bottom:auto;}}
+@media(max-width:850px){.founder-editorial{grid-template-columns:1fr;}.founder-stage,.founder-portrait-frame{min-height:365px;height:365px;}.founder-stage{background-size:100% 100%;}.founder-editorial .brand-founder-photo{width:min(91%,340px);bottom:-115px;left:53%;}.founder-editorial-copy{padding:24px 25px 32px;}.founder-stage:after{content:'';position:absolute;inset:auto 0 0;height:34px;background:linear-gradient(transparent,#110d0a);pointer-events:none;z-index:2;}}
+@media(max-width:390px){.founder-stage,.founder-portrait-frame{min-height:335px;height:335px;}.founder-editorial .brand-founder-photo{width:min(91%,305px);bottom:-102px;}.founder-editorial-copy{padding:20px 18px 28px;}}

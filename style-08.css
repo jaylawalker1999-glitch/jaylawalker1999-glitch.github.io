@@ -1,0 +1,28 @@
+
+/* Website-level motion and mobile wayfinding; product surfaces untouched. */
+.wsa-page-shortcuts{display:none}
+#main .wsa-chapter{position:relative;isolation:isolate}
+#main .wsa-chapter::after{content:"";position:absolute;top:0;left:0;right:0;height:1px;pointer-events:none;background:linear-gradient(90deg,transparent,#876238 19%,#f2ce87 50%,#876238 81%,transparent);opacity:.75}
+#main .wsa-chapter.light::after{background:linear-gradient(90deg,transparent,#8f6a30 50%,transparent)}
+#main [id]{scroll-margin-top:105px}
+@media(max-width:850px){
+ header .wsa-page-shortcuts{display:flex;position:static;margin:0;width:100%;flex-direction:row;align-items:center;justify-content:space-between;gap:3px;padding:0 14px;background:#0d0b09;border-top:1px solid #352919;min-height:46px}
+ header .wsa-page-shortcuts a{flex:1;padding:0 3px;width:auto;display:flex;justify-content:center;align-items:center;white-space:nowrap;text-align:center;min-height:44px;font-size:11px;letter-spacing:.025em;color:#ded2bc;border-bottom:2px solid transparent}
+ header .wsa-page-shortcuts a[aria-current="page"]{color:#ffe1a1;border-color:#e8bd6d;background:linear-gradient(0deg,#b37b2120,transparent)}
+ header #navigation{max-height:calc(100dvh - 125px);overflow-y:auto;overscroll-behavior:contain}
+ header #menu{font-size:12px;white-space:nowrap}
+ #main .section.wsa-chapter{padding-block:54px 58px;border-bottom:1px solid #5c472e}
+ #main .section.wsa-chapter:not(.light):nth-of-type(even){background-color:#100d0a}
+ #main .section.wsa-chapter:not(.light):nth-of-type(odd){background-color:#090909}
+ #main .section.wsa-chapter:not(.light)::after{height:2px;background:linear-gradient(90deg,transparent,#775229 15%,#e8bc6d 50%,#775229 85%,transparent)}
+ #main .section.wsa-chapter > .wrap > .center:first-child{margin-bottom:27px}
+ #main .section.wsa-chapter > .wrap > .center:first-child .eyebrow{margin-bottom:13px}
+ #main .section.wsa-chapter .feature-row{padding-bottom:45px;margin-bottom:10px}
+ #main [id]{scroll-margin-top:142px}
+}
+@media(prefers-reduced-motion:no-preference){
+ #main>.rise,#main .section .wrap.in-view{animation:none}
+ #main .wsa-chapter.wsa-chapter-enter::after{animation:wsa-chapter-glint 1.1s ease-out both}
+ @keyframes wsa-chapter-glint{0%{opacity:.2;scale:.35 1}55%{opacity:1;scale:1 1}100%{opacity:.75;scale:1 1}}
+}
+@media(prefers-reduced-motion:reduce){#main .wsa-hero-enter,#main .wsa-scene-enter,#main .wsa-chapter-enter::after,#main .wsa-hero-scene::before{animation:none!important;translate:none!important;scale:none!important;opacity:revert}}

@@ -1,0 +1,13 @@
+
+/* V3 motion-only candidate. No permanent animation or content hidden before JS. */
+@media (prefers-reduced-motion: no-preference){
+  .hero .actions .btn:not(.secondary){position:relative;isolation:isolate;overflow:hidden}
+  .wsa-detail-motion{animation:wsa-detail-arrive .28s cubic-bezier(.2,.7,.2,1) both}
+  .wsa-result-motion{animation:wsa-value-arrive .42s cubic-bezier(.16,.72,.2,1) both;animation-delay:calc(var(--wsa-order,0) * 65ms)}
+  @keyframes wsa-message-arrive{from{opacity:.18;translate:0 5px}to{opacity:1;translate:0 0}}
+  @keyframes wsa-booking-arrive{0%{opacity:.25;scale:.98}55%{opacity:1;scale:1;filter:brightness(1.18)}100%{opacity:1;scale:1;filter:none}}
+  @keyframes wsa-gold-sweep{0%{transform:translateX(-110%);opacity:0}20%{opacity:.75}80%{opacity:.6}100%{transform:translateX(110%);opacity:0}}
+  @keyframes wsa-detail-arrive{from{opacity:.64;translate:0 4px}to{opacity:1;translate:0 0}}
+  @keyframes wsa-value-arrive{from{opacity:.68;translate:0 5px}to{opacity:1;translate:0 0}}
+}
+@media(prefers-reduced-motion:reduce){.wsa-detail-motion,.wsa-result-motion{animation:none!important;translate:none!important}}

@@ -1,0 +1,13 @@
+
+.founding-alert{display:inline-flex;align-items:center;gap:8px;max-width:100%;padding:7px 13px 7px 8px;margin-bottom:17px;border-radius:30px;background:linear-gradient(105deg,#b8832f,#f6d78c 46%,#dba94e);color:#211506;font-size:12px;font-weight:800;letter-spacing:.035em;line-height:1.3;box-shadow:0 0 18px #dba94e30;text-transform:uppercase;}
+.founding-alert>span{display:grid;place-items:center;flex:none;width:20px;height:20px;border:1px solid #38250e;border-radius:50%;font:bold 15px Arial,sans-serif;}
+.pricing-cohorts{align-items:stretch;}
+.pricing-cohorts .price-card{max-width:none;display:flex;flex-direction:column;align-items:flex-start;}
+.pricing-cohorts .price-card .btn{margin-top:auto;}
+.pricing-cohorts .price-card.founding,.price-card.founding-hero{border-color:#e3b45c;box-shadow:0 0 34px #dca74720;background:radial-gradient(ellipse at top left,#62431b66,transparent 68%),linear-gradient(145deg,#21190f,#0c0c0b);}
+.founding-value{display:flex;flex-wrap:wrap;align-items:center;gap:9px;margin:8px 0 4px;}
+.founding-saving{color:#f5d38a;font-weight:700;font-size:14px;line-height:1.5;}
+.founding-value s{color:#b9aa95;font-size:13px;}
+.founding-limit{color:#f1cf8d!important;font-size:13px!important;line-height:1.55;margin:6px 0 13px!important;}
+.founding-protection{font-size:13px!important;line-height:1.6;margin:10px 0 20px!important;color:#d9cdbb!important;}
+@media(max-width:420px){.founding-alert{font-size:11px;letter-spacing:.01em;}.pricing-cohorts .price-card{padding:21px;}}

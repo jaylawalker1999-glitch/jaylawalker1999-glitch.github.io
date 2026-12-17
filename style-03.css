@@ -1,0 +1,11 @@
+
+.logo .wsa-wordmark{display:block;width:166px;flex:none;line-height:0;margin-top:6px;mix-blend-mode:screen;transform:none}
+.logo .wsa-wordmark img{display:block;width:100%;height:auto;mix-blend-mode:screen}
+.logo .wsa-emblem{flex:none}
+.founder-stage{min-height:410px;padding:0 0 0;align-items:flex-end;background:repeating-linear-gradient(90deg,#0000 0 22px,#d3a55713 23px,#0000 26px),radial-gradient(ellipse at 25% 15%,#a5712f70,transparent 66%)}
+.founder-portrait-frame{width:min(100%,365px);height:420px;border:0;border-radius:0;background:transparent;box-shadow:none;overflow:visible;position:relative;align-self:flex-end}
+.founder-editorial .brand-founder-photo{position:absolute;bottom:-84px;left:0;width:100%;height:auto;object-fit:contain;filter:none;opacity:1;box-shadow:none;border:0}
+.founder-stage-label{background:linear-gradient(transparent,#080706c0)}
+@media(max-width:1100px){.logo .wsa-wordmark{width:144px}}
+@media(max-width:850px){.logo .wsa-wordmark{width:128px;margin-top:4px;transform:none}.founder-stage{min-height:345px;padding:0}.founder-portrait-frame{width:min(100%,295px);height:345px}.founder-editorial .brand-founder-photo{bottom:-80px}}
+@media(max-width:390px){.logo .wsa-wordmark{width:112px}.founder-stage{min-height:310px}.founder-portrait-frame{height:310px;width:min(100%,268px)}.founder-editorial .brand-founder-photo{bottom:-74px}}
